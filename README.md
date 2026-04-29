@@ -93,9 +93,3 @@ https://www.youtube.com/watch?v=741ENxv_3OM
 This tip is brought to you by Redpill Linpro — Salesforce partner helping businesses get more out of Marketing Cloud.
 
 https://www.redpill-linpro.com/en/products/salesforce
-
----
-
-## Tags
-
-`sfmc` `salesforce-marketing-cloud` `automation-studio` `sql` `api` `marketing-ops` `sfmc-tools`
